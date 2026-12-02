@@ -73,7 +73,7 @@ assets/
     favicon.png          파비콘 · 홈 화면 아이콘 (180x180)
     og.png               공유 미리보기 이미지 (1200x630)
     schedule.webp · .jpg 2박 3일 일정표 (연합 캠프 페이지)
-    posters/             포스터 (poster-5-7 · past-1-3 · past-math)
+    posters/             포스터 (poster-5-7 메인 통합 · poster-5 · poster-6 차수별(오시는 길) · past-1-3 · past-math)
     speakers/            강사진 사진 (차수-이름.jpg · .webp 640x800 / 메인용 -s 160x200)
     site/                배경 · 카드 사진 (데스크톱용 / 파일명 끝 -m 은 휴대폰용)
     gallery/             갤러리 사진 (이름-600.jpg 작은 것 / 이름-1200.jpg 큰 것)
