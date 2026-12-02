@@ -406,6 +406,14 @@ figure:hover>.zoom-ico{opacity:1}
   background:rgba(var(--ink-rgb),.9);backdrop-filter:blur(8px);border:1px solid var(--line)}
 .venue-photo figcaption b{display:block;font-size:15px}
 .venue-photo figcaption span{font-size:12px;color:var(--muted-2)}
+/* 차수별 포스터 + 지도 (오시는 길 5차 · 6차) — 포스터를 누르면 크게 보기 */
+.venue.has-poster{grid-template-columns:minmax(0,340px) 1fr}
+.venue-poster{margin:0;position:relative;border-radius:var(--radius);overflow:hidden;background:var(--card);cursor:zoom-in;
+  box-shadow:var(--shadow-drop)}
+.venue-poster img{width:100%;height:auto;display:block;transition:transform .6s ease}
+.venue-poster:hover img{transform:scale(1.03)}
+.venue-poster figcaption{position:absolute;left:12px;bottom:12px;padding:5px 12px;border-radius:4px;
+  background:rgba(var(--ink-rgb),.82);color:var(--text);font-size:12px;font-weight:500}
 
 /* 지난 캠프 - 포스터 + 현장 사진 */
 .past{display:grid;grid-template-columns:300px 1fr;gap:20px;align-items:start}
@@ -659,7 +667,8 @@ h3 .en{display:block;margin-top:4px;font-style:normal;font-family:var(--f-body);
   .flow{grid-template-columns:repeat(2,1fr)}
   .flow li:not(:last-child)::after{display:none}
   .archive{grid-template-columns:1fr}
-  .venue{grid-template-columns:1fr}
+  .venue,.venue.has-poster{grid-template-columns:1fr}
+  .venue-poster{max-width:360px;width:100%;margin:0 auto}
   .mapbox{min-height:220px}
   .past{grid-template-columns:1fr}
   .poster{max-width:340px;width:100%;margin:0 auto}
