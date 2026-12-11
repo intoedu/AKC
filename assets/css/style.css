@@ -565,6 +565,8 @@ a.card.card-wide,.card.card-wide{display:grid;grid-template-columns:1.1fr 1fr;ga
 .tt-img figcaption{position:absolute;left:14px;bottom:14px;padding:5px 12px;border-radius:4px;
   background:rgba(var(--ink-rgb),.78);font-size:11px;font-weight:600;letter-spacing:3px}
 .tt-days{display:grid;gap:30px}
+.tt-note{margin:24px 0 0;padding:14px 18px;border:1px solid var(--line);border-left:3px solid var(--yellow);border-radius:8px;font-size:14px;line-height:1.7;color:var(--muted)}
+.tt-note b{color:var(--text);font-weight:700}
 .tt-day h3{display:flex;align-items:center;gap:12px;margin-bottom:12px;font-family:var(--f-display);font-size:var(--fs-5)}
 .tt-day h3 span{font-family:var(--f-body);font-size:11px;font-weight:700;letter-spacing:3px;color:var(--accent)}
 .tt-day h3::after{content:"";flex:1;height:1px;background:var(--line)}
